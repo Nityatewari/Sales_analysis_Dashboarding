@@ -27,7 +27,7 @@ Tools & Techniques Used:
 5. Conditional Formatting
 6. Core Excel formulas (SUM, AVERAGE, IF, SUMIFS, COUNTA)
 
-Strategic Insights
+Strategic Insights:
 1. Top Category: Technology leads with $168,739 in revenue, followed closely by Office Supplies.
 2. Best-Selling Product: The Canon imageCLASS 2200 Copier is the top individual performer ($17,499+).
 3. Regional Leader: The West remains the strongest market, while the South represents a $389k growth opportunity.
